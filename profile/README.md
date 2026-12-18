@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
   <img alt="Valderas: From idea to shipped product. One person." src="./banner-light.png" width="100%">
-</picture>picture>
+</picture>
 
 <br />
 
