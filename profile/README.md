@@ -1,10 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
-  <img alt="Valderas: From idea to shipped product. One person." src="./banner-light.png" width="100%">
-</picture>
+# Valderas
 
-<br />
+**From idea to shipped product. One person.**
 
 Valderas BV is the independent design engineering studio of [Inti Valderas Caro](https://valderas.be). I design it and I build it, with AI in every step.
 
@@ -22,10 +18,6 @@ Valderas BV is the independent design engineering studio of [Inti Valderas Caro]
 Most repositories here are private client and product codebases.
 
 [valderas.be](https://valderas.be) · [LinkedIn](https://linkedin.com/in/inti-valderas-caro)
-
-
-
-
 
 
 
